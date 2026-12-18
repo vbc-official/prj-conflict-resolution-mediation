@@ -1,0 +1,17 @@
+{
+  "name": "prj-conflict-resolution-mediation",
+  "displayName": "Mediating Cross-Team Disagreements Around Shared Goals (Hòa giải xung đột liên nhóm xoay quanh mục tiêu chung)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-conflict-resolution-mediation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Mediating Cross-Team Disagreements Around Shared Goals | Hòa giải xung đột liên nhóm xoay quanh mục tiêu chung - Cung cấp quy trình hòa giải có cấu trúc để giải quyết va chạm ưu tiên",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-conflict-resolution-mediation (Hòa giải xung đột liên nhóm xoay quanh mục tiêu chung) to my current task",
+    "Validate inputs and checklist for prj-conflict-resolution-mediation"
+  ]
+}
